@@ -1,0 +1,11 @@
+[33mcommit 2ebe9283d55189fce4a7371f16f166fb47083d05[m[33m ([m[1;36mHEAD[m[33m -> [m[1;32mmain[m[33m, [m[1;33mtag: [m[1;33mbefore-zip-cleanup[m[33m)[m
+Author: Chyna Blue Ink <chynablueink@gmail.com>
+Date:   Fri Jan 16 17:25:51 2026 +0800
+
+    Add AWS-backed prompt library and improve prompt texts
+
+[33mcommit e0d83428b425232924b96973b0f0998d188aecfe[m
+Author: ChynaBlueInk <chynablueink@gmail.com>
+Date:   Sat Mar 15 21:36:27 2025 +0900
+
+    Cleaned up history: Removed AWS credentials and added .gitignore
